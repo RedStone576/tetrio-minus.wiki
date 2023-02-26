@@ -44,6 +44,6 @@ yada yada yada
 
 # External Links
 
-[My Discord Server](https://discord.gg/C2qHe7F)
-[Manifest V3 Docs](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[Dating App for tetr.​io Players](https://www.alz.org/)
+- [My Discord Server](https://discord.gg/C2qHe7F)  
+- [Manifest V3 Docs](https://developer.chrome.com/docs/extensions/mv3/intro/)  
+- [Dating App for tetr.​io Players](https://www.alz.org/)  
